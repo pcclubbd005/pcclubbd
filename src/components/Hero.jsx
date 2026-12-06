@@ -11,7 +11,7 @@ export default function Hero() {
         <div className="min-w-0">
           <p className="mb-3 flex flex-wrap items-center gap-2 text-sm font-bold uppercase tracking-wider text-cable">
             PC Club · Dhaka, Bangladesh
-            <span className="px-2 py-0.5 text-[30px] font-extrabold tracking-wider text-ink">
+            <span className="px-2 py-0.5 text-[10px] font-extrabold tracking-wider text-ink">
               Since 2005
             </span>
           </p>
